@@ -1,5 +1,25 @@
 {
+  "redirects": [
+    {
+      "source": "/wholesaler",
+      "destination": "/assessment?r=wholesaler",
+      "permanent": false
+    },
+    {
+      "source": "/Wholesaler",
+      "destination": "/assessment?r=wholesaler",
+      "permanent": false
+    },
+    {
+      "source": "/WHOLESALER",
+      "destination": "/assessment?r=wholesaler",
+      "permanent": false
+    }
+  ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }

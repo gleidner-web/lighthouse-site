@@ -14,6 +14,11 @@ const REF = (() => {
   }
 })();
 
+// Tags for channels (print, posts), not people. These still label the
+// submission, but readers see the anonymous wording, not "I sent you this link."
+const CHANNEL_TAGS = ["wholesaler"];
+const PERSONAL = Boolean(REF) && !CHANNEL_TAGS.includes(REF.toLowerCase());
+
 const QUESTIONS = [
   {
     dimension: "Owner Dependence",
@@ -289,7 +294,7 @@ export default function Assessment() {
                 financials required to get your score.
               </p>
               <p className="mt-3 text-sm leading-6 text-slate-500">
-                {REF
+                {PERSONAL
                   ? "When you finish, your answers come straight to me. Since I sent you this link personally, I'll know they're yours."
                   : "When you finish, your answers come straight to me so I can see how owners are scoring. Your name, company, and email don't, unless you choose to add them."}
               </p>
@@ -375,7 +380,7 @@ export default function Assessment() {
             </div>
 
             <p className="mt-4 text-sm leading-6 text-slate-500">
-              {REF
+              {PERSONAL
                 ? "Your answers have come to me. Since I sent you this link personally, I'll know they're yours."
                 : "Your answers have come to me anonymously. Your name, company, and email don't, unless you add them below."}
             </p>
