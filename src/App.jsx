@@ -113,6 +113,12 @@ export default function LighthousePointAdvisorsSite() {
   const testimonials = [
     {
       quote:
+        "Greg Leidner has been a trusted advisor to me as CEO. When I'm working through a tough decision, Greg asks the questions that help me see it more clearly and offers sound advice I can act on. As a board member at Everflow, he's helped me think through difficult decisions, weigh the trade-offs, and get clear on what matters most. He brings the kind of perspective I'd want alongside me in any business. I'd recommend him wholeheartedly to any business leader looking for a trusted advisor.",
+      name: "Andrew Pacifico",
+      title: "Chief Executive Officer, Everflow Supplies",
+    },
+    {
+      quote:
         "Lighthouse Point brings a fresh perspective to your organization while facilitating conversations that allow every employee to be heard and share their brightest ideas. Lighthouse Point drives action and results.",
       name: "Chief Commercial Officer",
       title: "National HDPE Pipe Manufacturer",
@@ -706,7 +712,7 @@ export default function LighthousePointAdvisorsSite() {
               </h2>
             </div>
 
-            <div className="grid gap-8 lg:grid-cols-3">
+            <div className="grid gap-8 md:grid-cols-2">
               {testimonials.map((t, idx) => (
                 <div
                   key={idx}
